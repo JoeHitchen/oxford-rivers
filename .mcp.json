@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "Oxford Rivers (Dev)": {
+    "Rivers Database (Vos Dev)": {
       "type": "http",
-      "url": "http://localhost:8000/mcp"
+      "url": "http://mcp.jh-vos/mysql-rivers-vos/"
     }
   }
 }
